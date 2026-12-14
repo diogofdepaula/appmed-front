@@ -630,8 +630,8 @@ export const MultiplesSimultaneos = ({ handleAdicinarMultiplos, ind }) => {
                 {
                     indice: ind + 1,
                     justificativa:
-                        "Exame de rotina antes de iniciar imunobiológico. " +
-                        "Exame para investigação de tuberculose latente.\nFazer " +
+                        "Paciente com Doença inflamatória imunomediada candidato à imunossupressão com imunobiológico." +
+                        "Exame protocolar para investigação de tuberculose latente.\nFazer " +
                         "somente um dos dois exames conforme disponibilidade.\n" +
                         "Não precisa fazer os dois."
                     ,
@@ -642,9 +642,9 @@ export const MultiplesSimultaneos = ({ handleAdicinarMultiplos, ind }) => {
                             mod: "PPD (teste tuberculínico)",
                         },
                         {
-                            codigo: "40323056",
-                            original: "Anticorpos neutralizado do interferon",
-                            mod: "Anticorpos neutralizado do interferon",
+                            codigo: "40324648",
+                            original: "Ensaio para dosagem da liberação de interferon gama",
+                            mod: "Ensaio para dosagem da liberação de interferon gama",
                         },
                     ],
                 },
